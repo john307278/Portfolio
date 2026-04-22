@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+
+  <!-- Your compiled CSS -->
+  <link rel="stylesheet" href="styles/styles.css" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome v6 — single source (do NOT also include v5) -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        referrerpolicy="no-referrer" />
+</head>
+
+<body class="main-content">
+  <header class="section sec1 header active" id="home">
+    <div class="header-content">
+      <div class="left-header">
+        <div class="h-shape"></div>
+        <div class="image">
+          <img src="img/img-port2.jpg" alt="">
+        </div>
+      </div>
+
+      <div class="right-header">
+        <h1 class="name">
+          Hi, I'm <span>Yiannis Karousos,</span>
+          and I study Computer Science.
+        </h1>
+        <p>
+          I am a Computer Science student at the University of Technology Sydney with a strong interest in all facets of the field, from software development and systems design to emerging technologies. Majoring in Artificial Intelligence and Data Analytics, I am passionate about leveraging data-driven insights and intelligent systems to solve complex real-world problems. I enjoy exploring the intersection of theory and application, continually expanding my skills to stay at the forefront of technological innovation.
+        </p>
+
+        <div class="btn-con">
+          <a href="#" class="main-btn">
+            <span class="btn-text">Download CV</span>
+            <span class="btn-icon">
+              <i class="fa-solid fa-download"></i>
+            </span>
+          </a>
+        </div> <!-- /.btn-con -->
+      </div>   <!-- /.right-header -->
+    </div>     <!-- /.header-content -->
+  </header>
+
+  <main>
+    <!--
+    <section class="section sec2 about" id="about">
+      <div class="main-title">
+        <h2>About <span>me</span><span class="bg-text">my stats</span></h2>
+      </div>
+    </section>
+    -->
+
+    <section class="section sec3 portfolio" id="portfolio">
+  <div class="main-title">
+    <h2>My <span>Portfolio</span><span class="bg-text">My Work</span></h2>
+  </div>
+  <p class="por-text">
+    Here is some of my work I've done in various programming languages.
+  </p>
+
+  <div class="portfolios" style="display: grid; grid-template-columns: repeat(2, minmax(280px, 400px)); justify-content: center; gap: 2rem;">
+    <div class="portfolio-item">
+      <div class="image"><img src="img/img-port1.jpg" alt="Hackathon Project"></div>
+      <div class="hover-items">
+        <h3>Hackathon Project</h3>
+        <div class="icons">
+          <a href="https://github.com/mjhanlab/atom-causalpath" class="icon" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="portfolio-item">
+      <div class="image"><img src="img/img-port3.png" alt="Image Classification"></div>
+      <div class="hover-items">
+        <h3>Image Classification</h3>
+        <div class="icons">
+          <a href="https://github.com/john307278/Image-Classification" class="icon" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div> <!-- /.portfolios -->
+</section>
+
+    <section class="section sec4 blogs" id="blogs"></section>
+
+    <section class="section sec5 contact" id="contact">
+      <div class="contact-container">
+        <div class="main-title">
+          <h2>Contact <span>Me</span><span class="bg-text">Get in touch</span></h2>
+        </div>
+
+        <div class="contact-content-con">
+          <div class="left-contact">
+            <h4>Contact me here</h4>
+            <p>
+              If you have any questions or would like to get in touch, feel free to reach out to me via email or connect with me on LinkedIn.
+            </p>
+
+            <div class="contact-info">
+              <div class="contact-item">
+                <div class="icon">
+                  <i class="fa-solid fa-location-dot"></i> Location :
+                </div>
+                <p> Sydney, Australia</p>
+              </div>
+
+              <div class="contact-item">
+                <div class="icon">
+                  <i class="fa-solid fa-envelope"></i> Email :
+                </div>
+                <p> yiannis710@gmail.com</p>
+              </div>
+
+              <div class="contact-item">
+                <div class="icon">
+                  <i class="fa-solid fa-user-graduate"></i> Education :
+                </div>
+                <p> University of Technology Sydney</p>
+              </div>
+
+              <div class="contact-item">
+                <div class="icon">
+                  <i class="fa-solid fa-phone"></i> Mobile Number :
+                </div>
+                <p> +61 426 110 121</p>
+              </div>
+            </div>
+
+            <div class="contact-icons">
+              <div class="contact-icon">
+                <a href="#" target="_blank"><!-- social link --></a>
+              </div>
+            </div>
+          </div> <!-- /.left-contact -->
+
+          <div class="right-contact">
+  <form action="https://formspree.io/f/mvgqllgj" method="POST" class="contact-form">
+    <div class="input-control i-c-2">
+      <input type="text"  name="name"  required placeholder="Your Name"  autocomplete="name">
+      <input type="email" name="email" required placeholder="Your Email" autocomplete="email">
+    </div>
+
+    <div class="input-control">
+      <input type="text" name="subject" required placeholder="Enter Subject">
+    </div>
+
+    <div class="input-control">
+      <textarea name="message" rows="8" required placeholder="Message Here..."></textarea>
+    </div>
+
+    
+    <input type="hidden" name="_subject" value="New enquiry from portfolio site">
+    <input type="text" name="_gotcha" style="display:none">
+
+    <div class="submit-btn">
+      <button type="submit" class="main-btn">
+        <span class="btn-text">Send Enquiry</span>
+        <span class="btn-icon"><i class="fa-solid fa-paper-plane"></i></span>
+      </button>
+    </div>
+    <p class="form-status" aria-live="polite" role="status"></p>
+  </form>
+</div> <!-- /.right-contact -->
+        </div>   <!-- /.contact-content-con -->
+      </div>     <!-- /.contact-container -->
+    </section>
+  </main>
+
+  <div class="controls">
+    <div class="control control-1 active-btn" data-id="home">
+      <i class="fa-solid fa-house"></i>
+    </div>
+    <!--
+    <div class="control control-2" data-id="about">
+      <i class="fa-solid fa-user"></i>
+    </div>
+    -->
+  
+    <div class="control control-3" data-id="portfolio">
+      <i class="fa-solid fa-briefcase"></i>
+    </div>
+    <!--
+    <div class="control control-4" data-id="blogs">
+      <i class="fa-solid fa-newspaper"></i>
+    </div>
+    -->
+    <div class="control control-5" data-id="contact">
+      <i class="fa-solid fa-envelopes-bulk"></i>
+    </div>
+  </div>
+  <div class="theme-btn">
+        <i class="fa-solid fa-circle-half-stroke"></i>
+    </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
